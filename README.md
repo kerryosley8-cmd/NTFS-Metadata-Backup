@@ -8,7 +8,9 @@ Windows 上的 NTFS 元数据备份与恢复实验工具 · 桌面端 DiskCenter
 
 我对 NTFS 也还在摸索。这个项目是在 AI 协助下写出来的。**我不知道它在你的故障盘上是否有用。** 我把源码、失败案例和假设放在这里，欢迎拿去改，也欢迎直接指出哪一步想错了。
 
-[如何编译和测试](docs/BUILD.md) · [实验记录](docs/EXPERIMENTS.md) · [我可以贡献什么](CONTRIBUTING.md) · [MIT](LICENSE)
+[下载 Windows x64 实验版](https://github.com/kerryosley8-cmd/NTFS-Metadata-Backup/releases/tag/v0.13.0) · [如何编译和测试](docs/BUILD.md) · [实验记录](docs/EXPERIMENTS.md) · [我可以贡献什么](CONTRIBUTING.md) · [MIT](LICENSE)
+
+下载 Release 中的 DiskCenter 压缩包，完整解压后打开 `DiskCenter.cmd`。需要 .NET 10 Desktop Runtime x64 和安装在标准位置的 PowerShell 7.4 或更高版本。先在测试数据上熟悉操作，保留重要文件的独立备份。请勿在故障原盘上试验。
 
 ![DiskCenter 演示界面，盘名和序列号为虚构数据](docs/backup.png)
 
