@@ -1,0 +1,28 @@
+<Application x:Class="DiskCenter.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" StartupUri="Main.xaml">
+<Application.Resources>
+ <SolidColorBrush x:Key="BorderColor" Color="#D7DFEA"/>
+ <Style TargetType="Button">
+  <Setter Property="Foreground" Value="#20304B"/><Setter Property="Background" Value="White"/>
+  <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/><Setter Property="BorderThickness" Value="1"/>
+  <Setter Property="Padding" Value="12,7"/><Setter Property="Cursor" Value="Hand"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+   <Border x:Name="box" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}" CornerRadius="4">
+    <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"/>
+   </Border>
+   <ControlTemplate.Triggers>
+    <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="box" Property="BorderBrush" Value="#2873DC"/><Setter TargetName="box" Property="Opacity" Value=".84"/></Trigger>
+    <Trigger Property="IsPressed" Value="True"><Setter TargetName="box" Property="Opacity" Value=".66"/></Trigger>
+    <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="box" Property="BorderBrush" Value="#1049AB"/></Trigger>
+    <Trigger Property="IsEnabled" Value="False"><Setter TargetName="box" Property="Opacity" Value=".5"/></Trigger>
+   </ControlTemplate.Triggers>
+  </ControlTemplate></Setter.Value></Setter>
+ </Style>
+ <Style TargetType="TextBox"><Setter Property="Padding" Value="7,6"/><Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="BorderBrush" Value="#AABBD0"/></Style>
+ <Style TargetType="ComboBox"><Setter Property="Padding" Value="8,6"/><Setter Property="MinHeight" Value="33"/></Style>
+ <Style TargetType="DataGridColumnHeader"><Setter Property="Background" Value="#F2F5FA"/><Setter Property="Foreground" Value="#52637A"/><Setter Property="Padding" Value="11,7"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="BorderBrush" Value="#DCE4EE"/><Setter Property="BorderThickness" Value="0,0,1,1"/></Style>
+ <Style TargetType="DataGridCell"><Setter Property="BorderThickness" Value="0"/><Setter Property="Padding" Value="11,0"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="DataGridCell"><Border Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}"><ContentPresenter VerticalAlignment="Center"/></Border></ControlTemplate></Setter.Value></Setter>
+  <Style.Triggers><Trigger Property="IsSelected" Value="True"><Setter Property="Background" Value="#DDEBFF"/><Setter Property="Foreground" Value="#0A428D"/></Trigger></Style.Triggers>
+ </Style>
+</Application.Resources>
+</Application>
